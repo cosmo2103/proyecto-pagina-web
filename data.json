@@ -1,0 +1,66 @@
+{
+  "tipos": [
+    {
+      "nombre": "Escalada deportiva",
+      "descripcion": "Se practica en rutas con seguros fijos. Ideal para quienes buscan mejorar fuerza, técnica y control mental.",
+      "imagen": "https://images.unsplash.com/photo-1606214174585-fe31582dc6ee?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "nombre": "Boulder",
+      "descripcion": "Escalada en bloques bajos sin cuerda, usando colchonetas para amortiguar caídas.",
+      "imagen": "https://images.unsplash.com/photo-1581092160562-40aa09e342a1?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "nombre": "Escalada tradicional",
+      "descripcion": "El escalador coloca sus propios seguros a medida que avanza, siendo más técnica y exigente.",
+      "imagen": "https://images.unsplash.com/photo-1534361960057-19889db9621e?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "nombre": "Escalada en hielo",
+      "descripcion": "Se practica sobre cascadas de hielo con herramientas específicas como crampones y piolets.",
+      "imagen": "https://images.unsplash.com/photo-1517349812054-91b0996256b3?auto=format&fit=crop&w=800&q=60"
+    }
+  ],
+  "materiales": [
+    {
+      "nombre": "Arnés",
+      "descripcion": "Elemento de seguridad que conecta al escalador con la cuerda.",
+      "imagen": "imagenes/descargar (3).jpg"
+    },
+    {
+      "nombre": "Cuerda dinámica",
+      "descripcion": "Diseñada para absorber el impacto de una caída.",
+      "imagen": "imagenes/descargar (4).jpg"
+    },
+    {
+      "nombre": "Casco",
+      "descripcion": "Protege de caídas de rocas o golpes accidentales.",
+      "imagen": "imagenes/Vega-casco-escalada-montanismo-Salewa-gris.jpg"
+    },
+    {
+      "nombre": "Mosquetones y cintas exprés",
+      "descripcion": "Permiten conectar la cuerda a los seguros de la pared. Deben ser resistentes y ligeros.",
+      "imagen": "https://images.unsplash.com/photo-1579041587697-88408e34cbe1?auto=format&fit=crop&w=800&q=60"
+    }
+  ],
+  "parques": [
+    {
+      "nombre": "Suesca",
+      "ubicacion": "Cundinamarca, Colombia",
+      "descripcion": "Considerado el epicentro de la escalada en Colombia, con más de 400 rutas.",
+      "imagen": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "nombre": "El Peñol de Guatapé",
+      "ubicacion": "Antioquia, Colombia",
+      "descripcion": "Un monolito icónico de 220 metros con rutas de escalada y vistas panorámicas.",
+      "imagen": "https://images.unsplash.com/photo-1523437113738-281d8d0d4c50?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "nombre": "Machetá",
+      "ubicacion": "Cundinamarca, Colombia",
+      "descripcion": "Un destino natural con rutas para todos los niveles, ideal para practicar escalada deportiva.",
+      "imagen": "https://images.unsplash.com/photo-1605126466889-90f8c8b3f8d9?auto=format&fit=crop&w=800&q=60"
+    }
+  ]
+}
